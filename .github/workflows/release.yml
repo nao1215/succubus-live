@@ -49,7 +49,7 @@ jobs:
             exit 1
           fi
 
-      - uses: nao1215/setup-gozen@1c378fc446f62ecb29a7bcd40aea6dff8565d698 # v0.1.1
+      - uses: nao1215/setup-gozen@04d0d6031ea0e813fa2d95cc198cefb83244aa21 # v0.1.2
         id: gozen
 
       - name: Export the desktop zips
@@ -65,7 +65,7 @@ jobs:
         run: echo "hashes=$(base64 -w0 < dist/checksums.txt)" >> "$GITHUB_OUTPUT"
 
       - name: Install cosign
-        uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       # Keyless: the certificate in the bundle names this workflow and the tag, through GitHub's OIDC.
       - name: Sign checksums.txt
