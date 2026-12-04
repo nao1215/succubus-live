@@ -16,6 +16,16 @@ Succubus Live is a chat-stream game for web browsers, Windows, macOS and Linux. 
 
 <p align="center"><a href="https://nao1215.github.io/succubus-live/">Watch in your browser</a> on a PC or a phone without downloading anything, or get a desktop zip from <a href="https://github.com/nao1215/succubus-live/releases">the releases</a>.</p>
 
+On Windows, [Scoop](https://scoop.sh/) installs the `succubus-live` command and a Start menu shortcut:
+
+```shell
+scoop bucket add nao1215 https://github.com/nao1215/scoop-bucket
+```
+
+```shell
+scoop install succubus-live
+```
+
 <p align="center"><img src="./doc/img/demo.gif" width="720" alt="opening a stream, typing a comment, sending a tip, full screen, and moving to another stream"></p>
 
 | Lobby: every channel, live, the busiest first | Chat: she reads your comment and answers |
