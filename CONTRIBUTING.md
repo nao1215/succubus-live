@@ -53,3 +53,7 @@ Commit `src/`, `game/` and `game/assets/voice/` together, so the voices always m
 3. The `Release` workflow runs the checks of `make verify` on the tag, exports the desktop zips, signs `checksums.txt` with cosign and publishes them.
 
 GitHub Pages follows `main`, after the same checks.
+
+## AI assistants
+
+You may use an LLM to write a contribution. Do not add a `Co-authored-by:` trailer or a "Generated with" line for an AI tool. A pull request that has one is closed, because it shows this file was not read.
